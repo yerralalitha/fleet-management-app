@@ -1,0 +1,77 @@
+<html>
+  <head>
+    <title>Admin Dashboard</title>
+    <style>
+      body {
+        display:flex; gap:20px;
+      }
+      .sidebar {
+        width:250px;
+        border-right:2px solid black;
+        padding:10px;
+      }
+      .navbar {
+        position:fixed;
+        top:0;
+        left:260px;
+        width:80%;
+        height:60px;
+        background:#ddd;
+        padding:10px;
+      }
+      .main {
+        margin-top:80px;
+        margin-left:260px;
+        padding:20px;
+        display:grid;
+        grid-template-columns:repeat(3,1fr);
+        gap:15px;
+      }
+      .card {
+        border:1px solid black;
+        padding:10px;
+        border-radius:10px;
+      }
+      img {
+        width:100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="sidebar">
+      <h3>Add Fleet</h3>
+      <input type="text" id="reg" placeholder="Reg No"><br><br>
+      <select id="category">
+        <option value="">Select Category</option>
+        <option value="Auto">Auto</option>
+        <option value="Car">Auto</option>
+        <option value="Truck">Auto</option>
+        <option value="Bus">Auto</option>
+      </select><br><br>
+      <input type="text" id="driver" placeholder="Driver Name"><br><br>
+      <select id="available">
+        <option value="">Availability</option>
+        <option value="Available">Available</option>
+        <option value="Unavailable">Unavailable</option>
+      </select><br><br>
+      <button id="addFleet">Add Fleet</button>
+    </div>
+    <div class="navbar">
+      <select id="filterCategory">
+        <option value="">All Categories</option>
+        <option value="Auto">Auto</option>
+        <option value="Car">Car</option>
+        <option value="Truck">Truck</option>
+        <option value="Bus">Bus</option>
+      </select>
+      <select id="filterAvailability">
+        <option value="">All Availability</option>
+        <option value="Available">Available</option>
+        <option value="Unavailable">Unavailable</option>
+      </select>
+      <button id="clearFilter">Clear Filter</button>
+    </div>
+    <div class="main" id="main"></div>
+    <sciprt src="script.js"></sciprt>
+  </body>
+</html>
